@@ -1,0 +1,1 @@
+Questo modulo è ancora largamente incompleto, la funzione di richiesta include al momento solo una scelta relativa all'estensione <i>.txt</i>. Non avendo la versione <b>3.10</b> di Python non potrò avvalermi della proprietà 'switch/case' e dovrò affidarmi ad una serie di <i>elif</i> quante potranno essere le estensioni richieste.  
